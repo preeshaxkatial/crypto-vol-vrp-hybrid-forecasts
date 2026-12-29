@@ -1,0 +1,68 @@
+{
+ "BTC": {
+  "n": 1714,
+  "start": "2021-03-24",
+  "end": "2025-12-01",
+  "mcs_consistent": false,
+  "regime_state": {
+   "corr_Pturb_fwdvol": -0.18451670616251414,
+   "corr_Pturb_trailing": -0.06545672224901333,
+   "auc_Pturb_fwd_above_median": 0.35752380355885843,
+   "mean_Pturb": 0.31771032289803136,
+   "mean_fwdvol_Pturb_gt_half": 48.953269692823284,
+   "mean_fwdvol_Pturb_le_half": 54.64390997258399,
+   "share_Pturb_gt_half": 0.2707117852975496
+  },
+  "atm_subsample": {
+   "n": 351,
+   "start": "2024-11-21",
+   "end": "2025-12-01",
+   "gap_mean": 1.7150887889401145,
+   "gap_median": 1.7000621807309741,
+   "gap_sd": 0.9083728817119279,
+   "share_pos": 0.9658119658119658,
+   "corr_dvol_atm": 0.9946775941841717,
+   "premium_dvol": 6.301630701623932,
+   "premium_atm": 4.591527667669572,
+   "qlike_dvol": 0.13334374162590054,
+   "qlike_atm": 0.12559727441041585,
+   "qlike_har": 0.23041879481664562,
+   "short_ann_dvol_priced": 61.23459947234557,
+   "short_ann_atm_priced": 42.70409556577411
+  },
+  "qlike_best_model": "TDNN-MS-GJR"
+ },
+ "ETH": {
+  "n": 1714,
+  "start": "2021-03-24",
+  "end": "2025-12-01",
+  "mcs_consistent": true,
+  "regime_state": {
+   "corr_Pturb_fwdvol": -0.06649690473812062,
+   "corr_Pturb_trailing": -0.035906880405145516,
+   "auc_Pturb_fwd_above_median": 0.43497982841558774,
+   "mean_Pturb": 0.2948062848246106,
+   "mean_fwdvol_Pturb_gt_half": 69.65078198080718,
+   "mean_fwdvol_Pturb_le_half": 71.94145821210567,
+   "share_Pturb_gt_half": 0.2602100350058343
+  },
+  "atm_subsample": {
+   "n": 351,
+   "start": "2024-11-21",
+   "end": "2025-12-01",
+   "gap_mean": 2.3761355497329655,
+   "gap_median": 2.398789065770366,
+   "gap_sd": 1.2571872034037048,
+   "share_pos": 0.9629629629629629,
+   "corr_dvol_atm": 0.9500520210083366,
+   "premium_dvol": -4.218030346809117,
+   "premium_atm": -6.620590397966583,
+   "qlike_dvol": 0.11105165790662605,
+   "qlike_atm": 0.12883849148203974,
+   "qlike_har": 0.10139618290578971,
+   "short_ann_dvol_priced": -90.70737912028817,
+   "short_ann_atm_priced": -123.98594362105929
+  },
+  "qlike_best_model": "HAR-RV"
+ }
+}
