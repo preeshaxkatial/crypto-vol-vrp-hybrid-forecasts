@@ -1,6 +1,6 @@
 # Do statistically superior crypto-volatility forecasts earn the variance risk premium?
 
-Code and data for *Hybrid GARCH-deep-learning models, regime switching and a DVOL-priced variance strategy in Bitcoin and Ether* (QRD 2027 submission; `paper/QRD2027_Submission_Final.pdf`).
+Code and data for *Hybrid GARCH-deep-learning models, regime switching and a DVOL-priced variance strategy in Bitcoin and Ether* 
 
 ## What the code does
 1. `src/forecast_full.py`: walk-forward forecasts of 30-day realised variance (HAR-RV, GARCH, GJR, two-regime MS-GJR, GRU, TDNN), refit every 30 days with a 30-day purge. Evaluation sample: 2021-03-24 to 2025-12-01 (1,714 origins).
